@@ -1,0 +1,25 @@
+{
+  "name": "alcovia-tools",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Tool layer for the Alcovia assistant: 8 tools over HTTP with authorization, policy and honest data handling.",
+  "scripts": {
+    "start": "tsx src/server.ts",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "luxon": "^3.5.0",
+    "tsx": "^4.19.0"
+  },
+  "devDependencies": {
+    "@types/express": "^4.17.21",
+    "@types/luxon": "^3.4.2",
+    "@types/node": "^20.14.0",
+    "@types/supertest": "^6.0.2",
+    "supertest": "^7.0.0",
+    "typescript": "^5.5.0",
+    "vitest": "^2.0.5"
+  }
+}
